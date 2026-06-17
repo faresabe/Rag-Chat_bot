@@ -11,7 +11,7 @@ from langchain_core.runnables import RunnablePassthrough
 load_dotenv()
 
 print("Loading PDF document...")
-loader = PyPDFLoader("TechCorp_Official_Employee_Handbook.pdf")
+loader = PyPDFLoader("Research_Proposal.pdf")
 document = loader.load()
 # print(document[0].page_content)
 
